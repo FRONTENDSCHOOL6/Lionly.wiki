@@ -1,3 +1,5 @@
+> [Commit Convention](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Commit-Convention)<br>
+
 ## members
 
 <html>
