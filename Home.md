@@ -10,6 +10,7 @@
 <body>
 <!--StartFragment-->
 
-|<span style="color:orange">황초원(조장)</span>|김태일(스크럼 마스터)|박지함|이지수|
+|황초원(조장)|김태일(스크럼 마스터)|박지함|이지수|
 |:---:|:---:|:---:|:---:|
+|<span style="color:orange">1ddd</span>||||
 |[GitHub 가기](https://github.com/chowonn)|[GitHub 가기](https://github.com/seumomo)|[GitHub 가기](https://github.com/itzwe)|[GitHub 가기](https://github.com/jisulee97)|
