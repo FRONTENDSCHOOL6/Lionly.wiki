@@ -1,7 +1,9 @@
 ![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=200&section=header&text=🦁Lionly🦁&fontSize=80&fontColor=fff&animation=scaleIn)
 
-> [Commit Convention](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Commit-Convention)<br>
-> [Screen Flow Chart](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Screen-Flow-Chart)<br>
+> [Screen Flow Chart 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Screen-Flow-Chart)<br>
+> [Coding Convention 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Coding-Convention)<br>
+> [Commit Convention 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Commit-Convention)<br>
+
 ## members
 
 <html>
