@@ -8,5 +8,4 @@
 <body>
 <!--StartFragment-->
 
-황초원 | 김태일 | 박지함 | 이지수
 [황초원(조장)](https://github.com/chowonn) | [김태일(스크럼 마스터)](https://github.com/seumomo) | [박지함](https://github.com/itzwe) | [이지수](https://github.com/jisulee97)
