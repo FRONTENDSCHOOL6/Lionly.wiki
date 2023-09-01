@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=250&section=header&text=Lionly&fontSize=80&fontColor=fff&animation=scaleIn)
+![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=250&section=header&text=Lionly&fontSize=80&fontColor=fff&animation=blink)
 
 > [Commit Convention](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Commit-Convention)<br>
 
