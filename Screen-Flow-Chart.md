@@ -1,4 +1,4 @@
-![흐름도 (1)](https://github.com/FRONTENDSCHOOL6/Lionly/assets/74188144/a9dd998c-3bc9-4d0a-9b34-eafb8961a124)
+![흐름도](https://github.com/FRONTENDSCHOOL6/Lionly/assets/74188144/d7596be0-d904-437b-8eb4-cc3e2352b401)
 # 화면 흐름
 
 ## 로그인 페이지
