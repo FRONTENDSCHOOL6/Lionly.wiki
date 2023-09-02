@@ -14,4 +14,4 @@
 |:---:|:---:|:---:|:---:|
 |[GitHub 가기](https://github.com/chowonn)|[GitHub 가기](https://github.com/seumomo)|[GitHub 가기](https://github.com/itzwe)|[GitHub 가기](https://github.com/jisulee97)|
 |프로젝트 목표|프로젝트 목표|프로젝트 목표|프로젝트 목표|
-||ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ|||
+||ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅁㅈㄷㅅㅎㅈㄷㅅㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ|||
