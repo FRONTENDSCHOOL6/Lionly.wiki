@@ -1,5 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=200&section=header&text=🦁Lionly🦁&fontSize=80&fontColor=fff&animation=scaleIn)
-# <span style="color:orange">Lionly's Coding Convention</span>
+# Lionly's Coding Convention
 ## 네이밍
 - 기본적으로 모든 네이밍에는 줄임말을 사용하지 않고, 직관적으로 알아볼 수 있도록 `Camel Case`로 작성합니다.
 - `Event Handler`의 이름은 `handle~`로 시작합니다.
