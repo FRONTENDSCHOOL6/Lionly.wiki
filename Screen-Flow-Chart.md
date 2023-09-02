@@ -1,3 +1,6 @@
+![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=200&section=header&text=🦁Lionly🦁&fontSize=80&fontColor=fff&animation=scaleIn)
+# Lionly's Screen Flow Chart
+
 ![흐름도](https://github.com/FRONTENDSCHOOL6/Lionly/assets/74188144/d7596be0-d904-437b-8eb4-cc3e2352b401)
 # 화면 흐름
 
