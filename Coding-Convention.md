@@ -19,7 +19,7 @@
 | tb_l.png | toggleButton_landing | 줄임말을 사용하지 않는다. |
 | checkbox_login.png | checkbox_login_check(default) | 상태가 존재한다면 작성한다. |
 
-## Function
+### Function
 - `show~` ➡️ 출력할 때
 - `get~` ➡️ 값을 얻을 때
 - `calc~` ➡️ 계산할 때
