@@ -16,6 +16,6 @@
 박지함 : 기능 구현을 통해서 리액트 및 관련 라이브러리 활용하는 실력 늘리기🐭<br>
 이지수 : 배운 것을 최대한 많이 활용하여 프로젝트 잘 마무리 하기🐣<br>
 
-|황초원(조장)|김태일(스크럼 마스터)|박지함|이지수|
+|⭐황초원(조장)⭐|💫김태일(스크럼 마스터)💫|🌟박지함🌟|🌠이지수🌠|
 |:---:|:---:|:---:|:---:|
 |[GitHub 가기](https://github.com/chowonn)|[GitHub 가기](https://github.com/seumomo)|[GitHub 가기](https://github.com/itzwe)|[GitHub 가기](https://github.com/jisulee97)|
