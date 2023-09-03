@@ -4,7 +4,7 @@
 > [Coding Convention 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Coding-Convention)<br>
 > [Commit Convention 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Commit-Convention)<br>
 
-## members
+## 🤗 members 🤗
 
 <html>
 <body>
