@@ -68,7 +68,7 @@ function aging(beforeAge) {
 ## 🍓 Component
 ### 🍑 속성
 속성에서 전개 연산자(`...`)를 사용할 경우에는 매개변수의 이름을 `...restProps`로 합니다.
-#### prop-types 검사
+#### 🍑 prop-types 검사
 - `Prop-Types`가 아닌 사용할 메서드를 `import`합니다.
 ```jsx
 import PropTypes from 'prop-types';  // [X]
