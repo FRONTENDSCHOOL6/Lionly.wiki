@@ -65,7 +65,7 @@ function aging(beforeAge) {
 - `forEach`, `map`과 같은 곳에서 함수식을 사용할 경우에는 화살표 함수를 사용합니다.
 - `Event Handler`와 같이 `Event`와 관련된 함수는 화살표 함수로 작성합니다.
 
-## Component
+## 🍓 Component
 ### 속성
 속성에서 전개 연산자(`...`)를 사용할 경우에는 매개변수의 이름을 `...restProps`로 합니다.
 #### prop-types 검사
@@ -80,7 +80,7 @@ import {string} from 'prop-types';   // [O]
 };
 ```
 
-## 내보내기
+## 🍓 내보내기
 - 하나의 파일에서 하나만 내보내지는 경우에만 `기본 내보내기`(`export default`)를 사용합니다.
 
 ## CSS
