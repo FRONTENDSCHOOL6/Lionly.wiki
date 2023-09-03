@@ -1,38 +1,38 @@
 ![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=200&section=header&text=🦁Lionly🦁&fontSize=80&fontColor=fff&animation=scaleIn)
 # Lionly's Coding Convention
-## 네이밍
+## 🍓 네이밍
 - 기본적으로 모든 네이밍에는 줄임말을 사용하지 않고, 직관적으로 알아볼 수 있도록 `Camel Case`로 작성합니다.
 - `Event Handler`의 이름은 `handle~`로 시작합니다.
 
-### 소스파일 네이밍
+### 🍓 소스파일 네이밍
 - `Component` 소스파일은 `Pascal Case`로 작성합니다.
 - `Hook` 소스파일은 `use`로 시작하는 `Camel Case`로 작성합니다.
 
-### 이미지 | 아이콘 네이밍
+### 🍓 이미지 | 아이콘 네이밍
 - `이름_구역_상태`로 작성합니다.
   - 구역은 Page명이며, 2개 이상 구역(Page)에서 사용될 경우에는 구역은 `Common`으로 통일합니다.
   - 상태가 존재하지 않는 경우에는 생략합니다.
 
-| 잘못된 예 | 올바른 예 | 설명 |
+| 🍓 잘못된 예 | 올바른 예 | 설명 |
 | :---: | :---: | :---: |
 | toggleButton | toggleButton_landing | 의미와 영역은 필수로 작성한다. |
 | tb_l.png | toggleButton_landing | 줄임말을 사용하지 않는다. |
 | checkbox_login.png | checkbox_login_check(default) | 상태가 존재한다면 작성한다. |
 
-### Function
+### 🍓 Function
 - `show~` ➡️ 출력할 때
 - `get~` ➡️ 값을 얻을 때
 - `calc~` ➡️ 계산할 때
 - `create~` ➡️ 생성할 때
 - `check~` ➡️ 확인하고 불린 값을 반환할 때
 
-### Hook
+### 🍓 Hook
 `useState` `Hook`을 사용할 때는, `set함수`의 이름은 `set~`으로 시작합니다.
 ```jsx
 [상태, set상태] = useState(초깃값);
 ```
 
-## 형식
+## 🍓 형식
 ### 변수
 
 - `var`는 사용하지 않습니다.
