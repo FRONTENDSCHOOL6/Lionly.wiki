@@ -16,6 +16,8 @@ export default defineConfig({
 })
 ```
 
+---
+
 ## SVG파일 Component로 불러오기
 `vite-plugin-svgr` 사용
 
@@ -32,3 +34,8 @@ import { ReactComponent as 불러올이름 } from '파일경로/파일명.svg';
 
 <불러올이름 width="500px"/>  // width를 설정하지 않아도 되고, 원하는 크기로 변경할 수 있습니다.
 ```
+
+---
+
+## favicon 만들기
+https://www.favicon-generator.org/에 접속하여 사진 파일을 넣으면 만들어주는 파일들과 코드들을 전부 삽입하면 됩니다.
