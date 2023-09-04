@@ -2,6 +2,20 @@
 
 # 🦁 Lionly's Project Guides 🦁
 
+## 절대경로 사용하기
+### 사용법
+```jsx
+/* vite.config.js */
+
+export default defineConfig({
+  resolve: {
+    alias: {
+      '@': resolve(__dirname, './src'),  // resolve 이하 코드 추가
+    },
+  },
+})
+```
+
 ## SVG파일 Component로 불러오기
 `vite-plugin-svgr` 사용
 
