@@ -83,6 +83,14 @@ https://www.favicon-generator.org/에 접속하여 사진 파일을 넣으면 �
 - `Do not allow bypassing the above settings`
   - 관리자의 권한을 가진 사람들도 위의 설정들이 적용되도록 합니다.
 
+<br>
+
+<div align="center">
+
+<img width="1018" alt="스크린샷 2023-09-05 072121" src="https://github.com/FRONTENDSCHOOL6/Lionly/assets/127176650/a64b4d40-ede9-4fa8-9759-9e79c1a835a2">
+
+</div>
+
 ---
 
 ## 리뷰어 자동으로 설정하기
@@ -93,6 +101,8 @@ https://www.favicon-generator.org/에 접속하여 사진 파일을 넣으면 �
 <img width="1018" alt="스크린샷 2023-09-05 072121" src="https://github.com/FRONTENDSCHOOL6/Lionly/assets/127176650/bed818b9-17e2-4216-9556-516755f83eef">
 
 </div>
+
+- 승인하는 리뷰를 남길 때는, 위의 `Review Changes` 버튼을 눌러 `Approve`를 선택하고 리뷰를 남기면 승인할 수 있습니다.
 
 ### 사용법
 - `merge`될 `branch`에 `.github` 폴더를 만들고 안에 `CODEOWNERS` 파일을 생성하고 다음과 같이 추가합니다.
