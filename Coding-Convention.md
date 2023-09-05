@@ -30,6 +30,9 @@
 기본적으로 `Component`는 `Pascal Case`로 작성합니다.
 - `svgr` `plugin`으로 만들어진 `Component`의 이름에는 마지막에 `~SVG`를 추가합니다.
 
+### 🍑 Class
+- 감싸주는 요소의 이름은 `wrapper`-`container`-`box` 순으로 사용합니다.
+
 ### 🍑 Hook
 `useState` `Hook`을 사용할 때는, `set함수`의 이름은 `set~`으로 시작합니다.
 ```jsx
