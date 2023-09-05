@@ -29,6 +29,7 @@ export default defineConfig({
 - 스크린샷의 `Usage`를 보면, `vite.config.js`에서 `svgr`을 `import`해 `plugins`에 추가하여 사용하는 것을 볼 수 있습니다.
   - 저는 `svgr`이 자동완성되지 않아, 직접 `import`했습니다.
 - 사용할 곳에서 `import`하여 `Component`처럼 사용합니다.
+  - 사용할 `SVG`파일이 `public`에 위치하면 사용되지 않는 것 같습니다.
 ```jsx
 import { ReactComponent as 불러올이름 } from '파일경로/파일명.svg';
 
