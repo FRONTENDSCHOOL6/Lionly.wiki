@@ -82,6 +82,7 @@ import {string} from 'prop-types';   // [O]
 
 ## 🍓 내보내기
 - 하나의 파일에서 하나만 내보내지는 경우에만 `기본 내보내기`(`export default`)를 사용합니다.
+- `기본 내보내기` 코드는 파일의 최하단에 배치합니다.
 
 ## 🍓 CSS
 `Tailwind CSS`로 스타일링을 하고, `Class`는 `module.css`에 작성합니다.
