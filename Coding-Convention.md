@@ -2,7 +2,6 @@
 # 🦁 Lionly's Coding Convention 🦁
 ## 🍓 네이밍
 - 기본적으로 모든 네이밍에는 줄임말을 사용하지 않고, 직관적으로 알아볼 수 있도록 `Camel Case`로 작성합니다.
-- `Event Handler`의 이름은 `handle~`로 시작합니다.
 
 ### 🍑 소스파일 네이밍
 - `Component` 소스파일은 `Pascal Case`로 작성합니다.
@@ -20,6 +19,7 @@
 | checkbox_login.png | checkbox_login_check(default) | 상태가 존재한다면 작성한다. |
 
 ### 🍑 Function
+- `Event Handler`의 이름은 `handle~`로 시작합니다.
 - `show~` ➡️ 출력할 때
 - `get~` ➡️ 값을 얻을 때
 - `calc~` ➡️ 계산할 때
