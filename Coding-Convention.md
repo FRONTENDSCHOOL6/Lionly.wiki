@@ -93,3 +93,5 @@ import {string} from 'prop-types';   // [O]
 
 ## 🍓 CSS
 `Tailwind CSS`로 스타일링을 하고, `Class`는 `module.css`에 작성합니다.
+- `module.css`에서 속성들을 유형별로 `@apply` 합니다.
+  - 예를 들면 다음과 같습니다, `width, height` | `hover:~` | `bg-~`| `border-~`|
