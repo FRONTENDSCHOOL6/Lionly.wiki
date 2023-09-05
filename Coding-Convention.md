@@ -32,7 +32,7 @@
 
 ### 🍑 Class
 - `BEM` 패턴을 사용합니다.
-- 감싸주는 요소의 이름은 `wrapper`-`container`-`box` 순으로 사용합니다.
+- 감싸주는 요소의 이름은 감싸지는 요소에 가까운 것부터 `wrapper`-`container`-`box` 순으로 사용합니다.
 
 ### 🍑 Hook
 `useState` `Hook`을 사용할 때는, `set함수`의 이름은 `set~`으로 시작합니다.
