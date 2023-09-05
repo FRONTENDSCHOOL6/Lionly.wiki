@@ -31,6 +31,7 @@
 - `svgr` `plugin`으로 만들어진 `Component`의 이름에는 마지막에 `~SVG`를 추가합니다.
 
 ### 🍑 Class
+- `BEM` 패턴을 사용합니다.
 - 감싸주는 요소의 이름은 `wrapper`-`container`-`box` 순으로 사용합니다.
 
 ### 🍑 Hook
