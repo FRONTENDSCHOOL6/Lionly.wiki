@@ -4,7 +4,8 @@
 > [Coding Convention 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Coding-Convention)<br>
 > [Commit Convention 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Commit-Convention)<br>
 > [Project Guides 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Project-Guides)<br>
-> [기획 자료 보기](https://www.canva.com/design/DAFtceXRQ3k/agEdG97Q74KYvxY_aIWNsg/view?utm_content=DAFtceXRQ3k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink#1)
+> [기획 자료 보기](https://www.canva.com/design/DAFtceXRQ3k/agEdG97Q74KYvxY_aIWNsg/view?utm_content=DAFtceXRQ3k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink#1)<br>
+> [Data Diagram 보기](https://github.com/FRONTENDSCHOOL6/Lionly/wiki/Data-Diagram)
 
 ## 🤗 members 🤗
 
