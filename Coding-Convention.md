@@ -1,5 +1,10 @@
 ![header](https://capsule-render.vercel.app/api?type=soft&color=E67800&height=200&section=header&text=🦁Lionly🦁&fontSize=80&fontColor=fff&animation=scaleIn)
 # 🦁 Lionly's Coding Convention 🦁
+## 🍓 디렉토리 구성
+- 수업 때 구성한 디렉토리를 참고하여 구성한다.
+- 데이터 CRUD와 관련된 파일들은 `/src/api` 이하에 구성한다.
+- `components` 폴더 이하에는 컴포넌트들을 유형별로 묶어서 구성한다.
+
 ## 🍓 네이밍
 - 기본적으로 모든 네이밍에는 줄임말을 사용하지 않고, 직관적으로 알아볼 수 있도록 `Camel Case`로 작성합니다.
 
